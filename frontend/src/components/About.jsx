@@ -1,5 +1,5 @@
 import React from 'react';
-import { Linkedin, Mail, FileText } from 'lucide-react';
+import { Linkedin, Mail } from 'lucide-react';
 import { FaGithub } from 'react-icons/fa';
 
 const About = () => {
@@ -52,46 +52,6 @@ const About = () => {
 
           {/* Links */}
           <div style={{ display: 'flex', gap: '12px', flexWrap: 'wrap' }}>
-            <a
-              href={`${process.env.PUBLIC_URL}/assets/documents/resume-embedded.pdf`}
-              target="_blank"
-              rel="noopener noreferrer"
-              style={{
-                display: 'flex',
-                alignItems: 'center',
-                gap: '6px',
-                padding: '6px 12px',
-                border: '1px solid var(--border-2)',
-                borderRadius: '4px',
-                fontSize: '15px',
-                color: 'var(--fg-btn)',
-                textDecoration: 'none',
-                backgroundColor: 'var(--surface)'
-              }}
-            >
-              <FileText size={16} />
-              Resume (Embedded)
-            </a>
-            <a
-              href={`${process.env.PUBLIC_URL}/assets/documents/resume-robotics.pdf`}
-              target="_blank"
-              rel="noopener noreferrer"
-              style={{
-                display: 'flex',
-                alignItems: 'center',
-                gap: '6px',
-                padding: '6px 12px',
-                border: '1px solid var(--border-2)',
-                borderRadius: '4px',
-                fontSize: '15px',
-                color: 'var(--fg-btn)',
-                textDecoration: 'none',
-                backgroundColor: 'var(--surface)'
-              }}
-            >
-              <FileText size={16} />
-              Resume (Robotics)
-            </a>
             <a
               href="https://github.com/jotheesh1729"
               target="_blank" 
