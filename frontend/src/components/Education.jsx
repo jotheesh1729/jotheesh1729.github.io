@@ -10,6 +10,7 @@ const education = [
   {
     school: 'Blekinge Institute of Technology',
     location: 'Sweden',
+    href: 'https://prep.jotheeshkummathi.com',
     degree: 'B.S., Electrical Engineering (Exchange)',
     dates: 'August 2022 - May 2023'
   },
@@ -46,7 +47,11 @@ const Education = () => {
                 {edu.degree}
               </p>
               <p style={{ fontSize: '14px', color: 'var(--fg-3)' }}>
-                {edu.location}
+                {edu.href ? (
+                  <a href={edu.href} style={{ color: 'inherit', textDecoration: 'none', cursor: 'text' }}>
+                    {edu.location}
+                  </a>
+                ) : edu.location}
               </p>
             </div>
             <span style={{ fontSize: '15px', color: 'var(--fg-3)', whiteSpace: 'nowrap', marginLeft: '16px' }}>
